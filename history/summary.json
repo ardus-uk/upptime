@@ -13,7 +13,7 @@
     "time": 555,
     "timeDay": 422,
     "timeWeek": 431,
-    "timeMonth": 494,
+    "timeMonth": 496,
     "timeYear": 544,
     "dailyMinutesDown": {
       "2026-01-26": 28
@@ -25,7 +25,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.pwtemple.co.uk.ico",
     "slug": "pw-temple",
     "status": "down",
-    "uptime": "68.12%",
+    "uptime": "68.10%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -36,7 +36,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 239,
+      "2026-12-24": 1243,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -417,7 +417,7 @@
     "time": 364,
     "timeDay": 267,
     "timeWeek": 310,
-    "timeMonth": 296,
+    "timeMonth": 298,
     "timeYear": 353,
     "dailyMinutesDown": {
       "2026-03-23": 60
@@ -428,17 +428,17 @@
     "url": "https://www.cumbria-rural-choirs.org.uk",
     "icon": "https://icons.duckduckgo.com/ip3/www.cumbria-rural-choirs.org.uk.ico",
     "slug": "cumbria-rural-choirs",
-    "status": "up",
+    "status": "down",
     "uptime": "96.03%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "78.60%",
     "time": 643,
-    "timeDay": 583,
-    "timeWeek": 720,
-    "timeMonth": 704,
-    "timeYear": 762,
+    "timeDay": 461,
+    "timeWeek": 673,
+    "timeMonth": 697,
+    "timeYear": 761,
     "dailyMinutesDown": {
       "2026-01-30": 34,
       "2026-04-27": 573,
@@ -555,7 +555,8 @@
       "2026-10-23": 921,
       "2026-10-22": 1440,
       "2026-10-21": 1440,
-      "2026-10-20": 752
+      "2026-10-20": 752,
+      "2026-12-24": 0
     }
   },
   {
@@ -572,8 +573,8 @@
     "time": 481,
     "timeDay": 320,
     "timeWeek": 420,
-    "timeMonth": 422,
-    "timeYear": 485,
+    "timeMonth": 425,
+    "timeYear": 484,
     "dailyMinutesDown": {
       "2026-02-19": 75,
       "2026-02-20": 81,
@@ -627,7 +628,7 @@
     "time": 553,
     "timeDay": 356,
     "timeWeek": 475,
-    "timeMonth": 499,
+    "timeMonth": 504,
     "timeYear": 553,
     "dailyMinutesDown": {
       "2026-02-19": 294,
