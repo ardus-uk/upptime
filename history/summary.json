@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 555,
-    "timeDay": 509,
-    "timeWeek": 462,
-    "timeMonth": 497,
+    "timeDay": 422,
+    "timeWeek": 431,
+    "timeMonth": 494,
     "timeYear": 544,
     "dailyMinutesDown": {
       "2026-01-26": 28
@@ -25,7 +25,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.pwtemple.co.uk.ico",
     "slug": "pw-temple",
     "status": "down",
-    "uptime": "68.16%",
+    "uptime": "68.12%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -36,7 +36,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-23": 235,
+      "2026-12-24": 239,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -399,8 +400,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   },
   {
@@ -415,9 +415,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 364,
-    "timeDay": 293,
-    "timeWeek": 302,
-    "timeMonth": 297,
+    "timeDay": 267,
+    "timeWeek": 310,
+    "timeMonth": 296,
     "timeYear": 353,
     "dailyMinutesDown": {
       "2026-03-23": 60
@@ -434,11 +434,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "78.60%",
-    "time": 642,
-    "timeDay": 862,
-    "timeWeek": 703,
-    "timeMonth": 708,
-    "timeYear": 761,
+    "time": 643,
+    "timeDay": 583,
+    "timeWeek": 720,
+    "timeMonth": 704,
+    "timeYear": 762,
     "dailyMinutesDown": {
       "2026-01-30": 34,
       "2026-04-27": 573,
@@ -570,9 +570,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.04%",
     "time": 481,
-    "timeDay": 498,
-    "timeWeek": 421,
-    "timeMonth": 426,
+    "timeDay": 320,
+    "timeWeek": 420,
+    "timeMonth": 422,
     "timeYear": 485,
     "dailyMinutesDown": {
       "2026-02-19": 75,
@@ -624,10 +624,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.94%",
-    "time": 554,
-    "timeDay": 513,
-    "timeWeek": 467,
-    "timeMonth": 504,
+    "time": 553,
+    "timeDay": 356,
+    "timeWeek": 475,
+    "timeMonth": 499,
     "timeYear": 553,
     "dailyMinutesDown": {
       "2026-02-19": 294,
