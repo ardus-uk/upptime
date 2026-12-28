@@ -36,7 +36,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-28": 160,
+      "2026-12-28": 227,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -430,7 +430,7 @@
     "slug": "cumbria-rural-choirs",
     "status": "up",
     "uptime": "95.90%",
-    "uptimeDay": "26.95%",
+    "uptimeDay": "31.58%",
     "uptimeWeek": "59.93%",
     "uptimeMonth": "90.78%",
     "uptimeYear": "77.83%",
