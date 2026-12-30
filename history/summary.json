@@ -25,7 +25,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.pwtemple.co.uk.ico",
     "slug": "pw-temple",
     "status": "down",
-    "uptime": "67.93%",
+    "uptime": "67.92%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -36,7 +36,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-29": 1062,
+      "2026-12-30": 185,
+      "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -399,8 +400,7 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
-      "2025-12-30": 1440
+      "2025-12-31": 1440
     }
   },
   {
@@ -428,17 +428,17 @@
     "url": "https://www.cumbria-rural-choirs.org.uk",
     "icon": "https://icons.duckduckgo.com/ip3/www.cumbria-rural-choirs.org.uk.ico",
     "slug": "cumbria-rural-choirs",
-    "status": "down",
-    "uptime": "95.85%",
-    "uptimeDay": "32.29%",
-    "uptimeWeek": "44.81%",
-    "uptimeMonth": "87.30%",
-    "uptimeYear": "77.54%",
-    "time": 646,
-    "timeDay": 427,
-    "timeWeek": 468,
-    "timeMonth": 621,
-    "timeYear": 758,
+    "status": "up",
+    "uptime": "95.83%",
+    "uptimeDay": "32.31%",
+    "uptimeWeek": "39.23%",
+    "uptimeMonth": "86.02%",
+    "uptimeYear": "77.44%",
+    "time": 647,
+    "timeDay": 573,
+    "timeWeek": 504,
+    "timeMonth": 631,
+    "timeYear": 759,
     "dailyMinutesDown": {
       "2026-01-30": 34,
       "2026-04-27": 573,
@@ -561,7 +561,8 @@
       "2026-12-27": 1053,
       "2026-12-26": 1440,
       "2026-12-28": 1087,
-      "2026-12-29": 596
+      "2026-12-29": 975,
+      "2026-12-30": 185
     }
   },
   {
@@ -634,7 +635,7 @@
     "timeDay": 452,
     "timeWeek": 462,
     "timeMonth": 453,
-    "timeYear": 553,
+    "timeYear": 552,
     "dailyMinutesDown": {
       "2026-02-19": 248,
       "2026-02-20": 80,
