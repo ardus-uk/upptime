@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 550,
-    "timeDay": 581,
-    "timeWeek": 415,
-    "timeMonth": 487,
-    "timeYear": 540,
+    "time": 549,
+    "timeDay": 336,
+    "timeWeek": 426,
+    "timeMonth": 486,
+    "timeYear": 539,
     "dailyMinutesDown": {
       "2026-01-26": 28
     }
@@ -25,7 +25,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.pwtemple.co.uk.ico",
     "slug": "pw-temple",
     "status": "down",
-    "uptime": "67.84%",
+    "uptime": "67.81%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -36,7 +36,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 402,
+      "2027-01-02": 237,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -399,8 +400,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   },
   {
@@ -414,9 +414,9 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 357,
-    "timeDay": 321,
-    "timeWeek": 246,
+    "time": 356,
+    "timeDay": 211,
+    "timeWeek": 244,
     "timeMonth": 281,
     "timeYear": 352,
     "dailyMinutesDown": {
@@ -429,16 +429,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.cumbria-rural-choirs.org.uk.ico",
     "slug": "cumbria-rural-choirs",
     "status": "down",
-    "uptime": "95.75%",
-    "uptimeDay": "13.21%",
-    "uptimeWeek": "18.58%",
-    "uptimeMonth": "80.42%",
-    "uptimeYear": "76.97%",
+    "uptime": "95.71%",
+    "uptimeDay": "11.43%",
+    "uptimeWeek": "18.35%",
+    "uptimeMonth": "77.51%",
+    "uptimeYear": "76.73%",
     "time": 648,
-    "timeDay": 415,
-    "timeWeek": 436,
-    "timeMonth": 599,
-    "timeYear": 757,
+    "timeDay": 433,
+    "timeWeek": 454,
+    "timeMonth": 593,
+    "timeYear": 758,
     "dailyMinutesDown": {
       "2026-01-30": 34,
       "2026-04-27": 573,
@@ -563,8 +563,9 @@
       "2026-12-28": 1087,
       "2026-12-29": 975,
       "2026-12-30": 986,
-      "2027-01-01": 212,
-      "2026-12-31": 1440
+      "2027-01-01": 1250,
+      "2026-12-31": 1440,
+      "2027-01-02": 237
     }
   },
   {
@@ -579,9 +580,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.04%",
     "time": 480,
-    "timeDay": 348,
-    "timeWeek": 395,
-    "timeMonth": 418,
+    "timeDay": 536,
+    "timeWeek": 405,
+    "timeMonth": 419,
     "timeYear": 483,
     "dailyMinutesDown": {
       "2026-02-19": 75,
@@ -634,9 +635,9 @@
     "uptimeMonth": "98.94%",
     "uptimeYear": "98.86%",
     "time": 553,
-    "timeDay": 269,
-    "timeWeek": 409,
-    "timeMonth": 437,
+    "timeDay": 616,
+    "timeWeek": 418,
+    "timeMonth": 441,
     "timeYear": 545,
     "dailyMinutesDown": {
       "2026-02-19": 248,
